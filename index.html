@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Venus Catering - Culinary Artistry for Your Event</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .parallax-container {
+            perspective: 10px;
+            height: 100vh;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-enter {
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181112] antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-[#f4f0f1] dark:border-[#3a2e30]">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-10 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="text-primary size-8 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-3xl">restaurant_menu</span>
+                </div>
+                <h2 class="text-[#181112] dark:text-white text-xl font-bold tracking-tight">Venus Catering</h2>
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-[#181112] dark:text-gray-200 hover:text-primary transition-colors text-sm font-medium" href="#menu">Menu</a>
+                <a class="text-[#181112] dark:text-gray-200 hover:text-primary transition-colors text-sm font-medium" href="#events">Events</a>
+                <a class="text-[#181112] dark:text-gray-200 hover:text-primary transition-colors text-sm font-medium" href="#philosophy">About</a>
+                <a class="text-[#181112] dark:text-gray-200 hover:text-primary transition-colors text-sm font-medium" href="#contact">Contact</a>
+                <button class="bg-primary hover:bg-red-700 text-white text-sm font-bold py-2.5 px-6 rounded-lg transition-transform hover:scale-105 shadow-md shadow-primary/20">
+                    Book a Tasting
+                </button>
+            </div>
+            <button class="md:hidden text-[#181112] dark:text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="pt-20">
+        <!-- Hero Section with Parallax Feel -->
+        <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <div class="w-full h-full bg-cover bg-center bg-no-repeat bg-fixed scale-105" data-alt="Luxurious table setting with gourmet food" style='background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzeCka_cRb8UlmkzUmLV70nwVxiTN-5mDh4Tjn1BnD9UyyGsaTcBUyZAkEHqLmErw7U02x1ARhveWKqy7DWfhYW5YzUFRkmNqVQPgZTGinbKbZqFGXJSUtqdvUpq9bu7vE03n3vhHfTA6oL_HGS6PeG-iboXUtDbQ-X5iXHmx0GLKgO4qL2qCFTdMJKhsYMoYMBXjCIg14iHNtL0jtioe66_ppezNRL562IR5bkei8oQlrYQ7lFnabvfBrZD6YXVvFdNT29nakG54");'>
+                </div>
+            </div>
+            <!-- Content -->
+            <div class="relative z-10 container mx-auto px-6 text-center text-white">
+                <div class="flex flex-col items-center gap-6 max-w-4xl mx-auto">
+                    <span class="inline-block py-1 px-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-xs font-semibold uppercase tracking-widest mb-2">
+                        Est. 2014
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-black leading-tight tracking-[-0.02em] drop-shadow-lg">
+                        We bring culinary artistry to your event
+                    </h1>
+                    <p class="text-lg md:text-xl font-normal opacity-90 max-w-2xl mx-auto leading-relaxed">
+                        Experience the Venus Standard. Where flavor meets design in a symphony of taste.
+                    </p>
+                    <div class="mt-8">
+                        <button class="bg-primary hover:bg-red-700 text-white text-base font-bold h-14 px-10 rounded-lg shadow-xl shadow-black/20 transition-all hover:-translate-y-1">
+                            Begin Your Journey
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/70 animate-bounce">
+                <span class="material-symbols-outlined text-4xl">keyboard_arrow_down</span>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="py-24 bg-background-light dark:bg-background-dark" id="philosophy">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px]">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="order-2 lg:order-1 relative">
+                        <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl aspect-[4/5]">
+                            <div class="w-full h-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjyv_da4bTtOlPco0lSJ5QfTypdEMqA8-K6yIaJ_elAi0ZXQzBN5HJ7wFoBTR1BUd7nzqejQGA0Pf9jZMQYBYPRmpQJUV6mnqE_3WU_nzHJhnw0lH_b39SDHXlLbPQjgmXM8z1H0CEFU6nA9kt2Ftx4A_52cUiEoiZXHaf8i9QzCOelKxVGFyymhw_0BQj7DSnoV-feLSDY-y5WTxZX9lOHmkaqM9LpMubmfQcq3oA9wadK6cv7NFnZri3I_s1XkhjYRKZt_CCclE");'>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-6 -left-6 w-full h-full border-2 border-primary/20 rounded-2xl z-0 hidden lg:block"></div>
+                    </div>
+                    <div class="order-1 lg:order-2 flex flex-col gap-8">
+                        <div class="flex flex-col gap-4">
+                            <h2 class="text-primary font-medium tracking-widest uppercase text-sm">Our Philosophy</h2>
+                            <h3 class="text-4xl md:text-5xl font-bold text-[#181112] dark:text-white leading-tight">
+                                Food is more than sustenance; it is an experience.
+                            </h3>
+                            <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed font-light">
+                                We combine seasonal ingredients with timeless recipes to create culinary art that elevates every gathering. From the first bite to the last crumb, we orchestrate a rhythm of flavors designed to linger in memory.
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary text-3xl">eco</span>
+                                <div>
+                                    <h4 class="font-bold text-lg text-[#181112] dark:text-white">Sustainable Sourcing</h4>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Local farms, ethical practices.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary text-3xl">palette</span>
+                                <div>
+                                    <h4 class="font-bold text-lg text-[#181112] dark:text-white">Artful Presentation</h4>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Visuals that match the taste.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Cards Section -->
+        <section class="py-24 bg-white dark:bg-[#1a0c0e]" id="events">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px]">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-[#181112] dark:text-white">Curated Experiences</h2>
+                    <p class="text-gray-600 dark:text-gray-400">Whatever the occasion, we provide a backdrop of exquisite taste.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Wedding Card -->
+                    <div class="group relative overflow-hidden rounded-xl h-[500px] cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBoSHGzM-9MniydL1kZ7ZNU85nEgFNs4xYxdakP2E9ajdZRWSoJX2jhRFnQozWQxg8X4A9waW1zqC4_50dxe9584DOSf09TQ56N_8EMpM2qjW1heLbPqtBFR7-uGBBRb0wUrr81p8KOhsWxXduSOH5MbT7jYoFcfaiaAoNioKqofl9uihEvpCEpKFD79UChnuJJJmG_oowjYk0DTHA0-ptH32YPWjPpbh-sDq1pRWm7PNF88hZqgD7brxdJPXBrEz3p3NRDWb6Ovz0");'>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8 w-full">
+                            <div class="mb-4 text-white/80">
+                                <span class="material-symbols-outlined text-4xl">favorite</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-2">Weddings</h3>
+                            <p class="text-gray-200 text-sm font-light mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                                Memories made in flavor. Bespoke menus tailored for your special day with elegance and grace.
+                            </p>
+                            <span class="text-primary font-bold text-sm uppercase tracking-wider group-hover:text-white transition-colors">Learn More</span>
+                        </div>
+                    </div>
+
+                    <!-- Corporate Card -->
+                    <div class="group relative overflow-hidden rounded-xl h-[500px] cursor-pointer mt-0 md:-mt-8">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAL62V5ZEypN2xqSd0YTMT9ENOjbzvl4YBvT94BNS9rxm615uYdMNmn0x2U5pWKMIOtJwr65i15Q6yrzP_3X3EB9RA3ikcUiGu7DR7KCC2OEewDGF4z7V-QVGTcxApuYp8PENlJ_8FoiJpIpZqpqpiniYcgL0eh5Db8YTBwpaTrc5McCqTVqVutUn9pdIHB4p4ci9k0G-Sfd7PHhfx84qqigkWEtEeMJNarLMZYiTyk-Eo8O6HWGMaBHaYuEsq4X8uqjQPkbz_Z8f0");'>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8 w-full">
+                            <div class="mb-4 text-white/80">
+                                <span class="material-symbols-outlined text-4xl">business_center</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-2">Corporate</h3>
+                            <p class="text-gray-200 text-sm font-light mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                                Impress your stakeholders with professional, high-end service that speaks volumes.
+                            </p>
+                            <span class="text-primary font-bold text-sm uppercase tracking-wider group-hover:text-white transition-colors">Learn More</span>
+                        </div>
+                    </div>
+
+                    <!-- Social Events Card -->
+                    <div class="group relative overflow-hidden rounded-xl h-[500px] cursor-pointer">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhcgNN0ekAWgH8tCloAp87lKgMmsFqQ1TlZyRQn43v6F9Ju45juPEL3HQdbG066xOag3W9cgzXEWS6Z7hM0UnCl9SH0seSOV4FaHFkom2ouHMxlTs7yiQECKxiMV5z39p1mpkiaWgzgCNfJE4KGrvTlSSNi6zHt527DlwMWKXu6n-D25Vfn6hNhX0kK9CBgRbaPgH9C_P9LwAvgIWdqY0jQabnuqm5tTZaQEBFja0cKC2yYqtYlIWpUblrAqKMdFhbmwAPnpqICx0");'>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8 w-full">
+                            <div class="mb-4 text-white/80">
+                                <span class="material-symbols-outlined text-4xl">celebration</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-2">Social Events</h3>
+                            <p class="text-gray-200 text-sm font-light mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                                Elevate the party with vibrant dishes and seamless presentation for any celebration.
+                            </p>
+                            <span class="text-primary font-bold text-sm uppercase tracking-wider group-hover:text-white transition-colors">Learn More</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Highlights Section -->
+        <section class="py-24 bg-background-light dark:bg-background-dark overflow-hidden" id="menu">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px] flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/3">
+                    <h2 class="text-4xl font-bold text-[#181112] dark:text-white mb-6">Menu Highlights</h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                        Our chefs curate seasonal menus that highlight the best ingredients of the moment. Explore our current favorites or request a custom creation.
+                    </p>
+                    <button class="bg-transparent border-2 border-[#181112] dark:border-white text-[#181112] dark:text-white hover:bg-[#181112] hover:text-white dark:hover:bg-white dark:hover:text-[#181112] transition-colors px-8 py-3 rounded-lg font-bold">
+                        View Full Menu
+                    </button>
+                </div>
+                <div class="md:w-2/3 w-full">
+                    <div class="flex overflow-x-auto gap-6 pb-8 hide-scrollbar snap-x snap-mandatory">
+                        <!-- Menu Item 1 -->
+                        <div class="min-w-[280px] md:min-w-[320px] snap-center bg-white dark:bg-[#1a0c0e] rounded-xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-800">
+                            <div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZ7AONtDJqcj44Sq0t00fTmZiyh4k7Bm-xUcLIP_d5hQG7LUsgy9mCiNtLKKrxaFg37x5PUQa9S4HXsaNVsTxWarDwh8woNKwqEFQ0ltzTUAilI8xEjfgKDr2nVXbSZyQ5U0bxMmC_FGBX0_ByZf2ae9jHrNinTBAFUl4PIP5FqlqQCwsjxERLFo2u8H41A0mwGORx96LSYoHAvADHuwj4PB1psWgCqMu0Ew37t7U5INr6Ed12xos-PH9-S8joYjM5yuvcD-VLhQs");'>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h4 class="font-bold text-lg text-[#181112] dark:text-white">Seared Scallops</h4>
+                                    <span class="text-primary font-bold">$24</span>
+                                </div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Cauliflower purée, lemon butter, micro greens.</p>
+                            </div>
+                        </div>
+
+                        <!-- Menu Item 2 -->
+                        <div class="min-w-[280px] md:min-w-[320px] snap-center bg-white dark:bg-[#1a0c0e] rounded-xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-800">
+                            <div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq8qrYi5lopF816tQ-ZOZDOwU5dyE2b49b0XhhbbVpj9sORhAoc3I4wDJdeT-MwSSLP22m1gafUZbeo6e4vPiSfvNDmxeqd94uDBKmPQ5jzcPNdYfI7ghLNfUONE4MJoFfEn6S5eJgsfE_Zzh_DMxFKHHiC1zH1_Y-xu498aDmekx_g3TGaqxlrau-iI5Guj2rm0LFGwoqEMsGWu5exnsKFvdqCt4FMli4GFDLuMgrdafA7NSIPHUEmQJB7xyj9MGRmu3iD03vHzQ");'>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h4 class="font-bold text-lg text-[#181112] dark:text-white">Filet Mignon</h4>
+                                    <span class="text-primary font-bold">$45</span>
+                                </div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Red wine reduction, truffle mashed potatoes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Menu Item 3 -->
+                        <div class="min-w-[280px] md:min-w-[320px] snap-center bg-white dark:bg-[#1a0c0e] rounded-xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-800">
+                            <div class="h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6cEPdcO_cESIjf1fR_5He_2E6RuGIOE_g70St46gsT5WaQoep6L2bWs-c4Gcd9B9p9eKPhnY_58bnE45vyJ_pyyts_9GirMaCYzbvjuf07fr-PfN-smGAuB_q_lvMfcW_c-06a1WLSbfOxEPqfBvgiOmS13Wgy3ICjepWol-0rS4gDHibjzT4K0C9YlwZqHBzz8DdOO2YNH9ovM7RBT14cQnjjtIYCcWJfdLjfJechqtG3lFoihzk86P16NjFsHrIaLgAbJv-cZ0");'>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h4 class="font-bold text-lg text-[#181112] dark:text-white">Chocolate Dome</h4>
+                                    <span class="text-primary font-bold">$18</span>
+                                </div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Dark chocolate mousse, raspberry coulis, gold leaf.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Execution Excellence Section -->
+        <section class="py-24 bg-white dark:bg-[#1a0c0e]">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px]">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 flex flex-col gap-8 order-2 lg:order-1">
+                        <div class="flex flex-col gap-4">
+                            <span class="text-primary text-sm font-bold tracking-widest uppercase">Precision in Motion</span>
+                            <h1 class="text-[#181112] dark:text-white text-4xl md:text-5xl font-black leading-[1.1] tracking-tighter">
+                                EVERY DETAIL, <br />
+                                <span class="relative inline-block">
+                                    PERFECTLY
+                                    <svg class="absolute w-full h-3 -bottom-1 left-0 text-primary opacity-80" fill="none" viewBox="0 0 200 9" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M2.00025 6.99997C25.7501 9.99995 232.5 0.99989 232.5 0.99989" stroke="currentColor" stroke-width="3"></path>
+                                    </svg>
+                                </span>
+                                EXECUTED.
+                            </h1>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300 text-lg font-light leading-relaxed max-w-lg">
+                            From the precise placement of silverware to the final garnish on the plate, our team operates with a symphony of coordination. We don't just serve food; we curate an atmosphere of flawless hospitality.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                            <button class="flex items-center justify-center gap-2 rounded-lg h-12 px-8 bg-primary text-white text-base font-bold hover:bg-red-700 transition-all shadow-xl shadow-red-900/20 w-full sm:w-auto">
+                                <span>View Our Process</span>
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 relative order-1 lg:order-2">
+                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-[2000ms] hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_DXBg5tT_3ddXpRxTkXyG0Z9XJGw25iH1FGZOQGBj6Z6JeEc5aLx3T4K3GGY1EGmR_utvUhzpud5kxdIODZ9IurEvMgHKFy6FrI9qsf9KedDXayC-IaKyQRYDXVPYc-vI32Px9CyXgK8myVRzFWokNwoUg2aVqoFkMYHEgmOuKFJG7TFbub2tFYjXZ_yjbyXXCQFkyt5cX91GxWzMCjP0nsn3m2gmBi5EsIDU3S53y0mNOOpBee6j6ufKAX-DVJJawkRXa4Ad_vI');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="py-24 bg-background-light dark:bg-background-dark">
+            <div class="container mx-auto px-6 max-w-4xl text-center">
+                <span class="material-symbols-outlined text-6xl text-primary/20 mb-6">format_quote</span>
+                <blockquote class="text-3xl md:text-4xl font-light italic leading-snug text-[#181112] dark:text-white mb-8">
+                    "The team at Venus Catering didn't just serve food; they curated an atmosphere. Our guests are still talking about the risotto."
+                </blockquote>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-1 bg-primary mb-4 rounded-full"></div>
+                    <cite class="not-italic font-bold text-lg text-[#181112] dark:text-white">Sarah & James Jenkins</cite>
+                    <span class="text-sm text-gray-500 dark:text-gray-400">Wedding, August 2023</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & CTA Section -->
+        <section class="py-24 bg-white dark:bg-[#1a0c0e]" id="contact">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px]">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 flex flex-col justify-center order-2 lg:order-1">
+                        <div class="mb-10 space-y-4">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 w-fit">
+                                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                <span class="text-xs font-bold text-primary uppercase tracking-widest">Inquire Now</span>
+                            </div>
+                            <h1 class="text-4xl lg:text-6xl font-light tracking-tight leading-[1.1] text-[#181112] dark:text-white">
+                                Start your <span class="font-semibold text-primary">journey</span> with us.
+                            </h1>
+                            <p class="text-lg text-[#181112]/70 dark:text-white/70 leading-relaxed max-w-md">
+                                Let us craft an unforgettable culinary experience for your next event. Tell us about your vision.
+                            </p>
+                        </div>
+
+                        <form class="bg-background-light dark:bg-[#2A1619] p-8 rounded-2xl shadow-lg border border-[#f4f0f1] dark:border-white/5 space-y-5">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                <label class="block">
+                                    <span class="text-sm font-medium text-[#181112] dark:text-white/90 mb-1.5 block">Full Name</span>
+                                    <input class="w-full h-12 px-4 rounded-lg bg-white dark:bg-black/20 border border-[#e6dbdd] dark:border-white/10 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-gray-400 text-[#181112] dark:text-white" placeholder="Jane Doe" type="text" />
+                                </label>
+                                <label class="block">
+                                    <span class="text-sm font-medium text-[#181112] dark:text-white/90 mb-1.5 block">Email Address</span>
+                                    <input class="w-full h-12 px-4 rounded-lg bg-white dark:bg-black/20 border border-[#e6dbdd] dark:border-white/10 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-gray-400 text-[#181112] dark:text-white" placeholder="jane@example.com" type="email" />
+                                </label>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                <label class="block relative">
+                                    <span class="text-sm font-medium text-[#181112] dark:text-white/90 mb-1.5 block">Event Type</span>
+                                    <select class="w-full h-12 px-4 rounded-lg bg-white dark:bg-black/20 border border-[#e6dbdd] dark:border-white/10 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-[#181112] dark:text-white appearance-none cursor-pointer">
+                                        <option disabled selected value="">Select type</option>
+                                        <option value="wedding">Wedding</option>
+                                        <option value="corporate">Corporate Gala</option>
+                                        <option value="private">Private Dinner</option>
+                                    </select>
+                                </label>
+                                <label class="block">
+                                    <span class="text-sm font-medium text-[#181112] dark:text-white/90 mb-1.5 block">Guest Count</span>
+                                    <input class="w-full h-12 px-4 rounded-lg bg-white dark:bg-black/20 border border-[#e6dbdd] dark:border-white/10 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-gray-400 text-[#181112] dark:text-white" placeholder="e.g. 150" type="number" />
+                                </label>
+                            </div>
+                            <div class="pt-4">
+                                <button class="w-full h-12 bg-primary hover:bg-[#b00e2a] text-white rounded-lg font-bold text-sm tracking-wide shadow-lg transition-all duration-300 flex items-center justify-center gap-2 group" type="button">
+                                    <span>Request Proposal</span>
+                                    <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="lg:col-span-7 relative h-[600px] w-full order-1 lg:order-2">
+                        <div class="relative w-full h-full">
+                            <div class="absolute top-0 right-0 w-[85%] h-[75%] rounded-2xl overflow-hidden shadow-2xl z-10">
+                                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVJ-EbYSQmWzteL-T023F6R7IimLYXaN5w_QMNaNt_VKd1z5xagzWSxacA6pL2oNrcJ0rH9W7g2xuozjUpM1PyCg55xmX1yvl-EHQXu2qtWZP7oLbE_RS2R5v6Bw_NP3WEUw2JEV7yvZGdOixQhkx0qgCh8KTgMZdXY6lBjPFqAOMo9EF3xfmWvAZHLUE42wAc2Q9W5pKE-_umKxtGoaN8SImSyeTuDwtjidX0dcZqtpPxdja1n_h8S2M2DdlQDIEs669dItFBgTk" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                                <div class="absolute bottom-6 left-6 text-white z-20">
+                                    <p class="text-sm font-medium uppercase tracking-widest opacity-80 mb-1">Culinary Art</p>
+                                    <p class="text-xl font-display font-light">Crafted with passion</p>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-12 left-0 w-[55%] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl z-20 border-8 border-white dark:border-background-dark">
+                                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQmnKy4gFpyNmHlmIsa8ZWdr2L6rYEcojaKn8c9QAxafl7poj798TshLGrLbWiTk6BwX9YfXKVkuzEIZ_B1y2q_68blKFzQGfJxG_wjcdgySv53AzzbY_QdbW50oLFZzbBtg6sRpP-1wSSfF1lntlZffY-Tqc5-TdQrWdCCMv1DtC_5H2ZM5uDpiJf_3O7YWI8zZSdqaN8h6PHk2xxWzxlig5mQdrcekxgWVgEwCAnYaGqZzz61HGHtoPBoJbbNrWzGuVYZIx4ETg" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-[#181112] text-white pt-20 pb-10">
+            <div class="container mx-auto px-6 md:px-10 max-w-[1280px]">
+                <div class="flex flex-col md:flex-row justify-between gap-16 border-b border-gray-800 pb-16">
+                    <div class="md:w-1/2">
+                        <h2 class="text-5xl font-bold tracking-tight mb-6">Ready to taste?</h2>
+                        <p class="text-gray-400 text-lg mb-8 max-w-md">
+                            Let's start planning your event. Schedule a tasting session or request a quote today.
+                        </p>
+                        <button class="bg-primary hover:bg-red-700 text-white text-lg font-bold py-4 px-10 rounded-lg transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                            Book a Tasting
+                        </button>
+                    </div>
+                    <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-10">
+                        <div>
+                            <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">location_on</span> Visit Us
+                            </h4>
+                            <p class="text-gray-400 mb-2">123 Culinary Avenue</p>
+                            <p class="text-gray-400">New York, NY 10012</p>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">call</span> Contact
+                            </h4>
+                            <p class="text-gray-400 mb-2">+1 (555) 123-4567</p>
+                            <p class="text-gray-400">events@venuscatering.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-center mt-10 text-sm text-gray-500 gap-4">
+                    <div class="flex gap-6">
+                        <a class="hover:text-white transition-colors" href="#">Instagram</a>
+                        <a class="hover:text-white transition-colors" href="#">Facebook</a>
+                        <a class="hover:text-white transition-colors" href="#">LinkedIn</a>
+                    </div>
+                    <p>© 2024 Venus Catering. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
